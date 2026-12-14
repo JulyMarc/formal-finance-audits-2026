@@ -1,0 +1,638 @@
+{
+  "summary": {
+    "seed": 20261214,
+    "corpus_total": 543,
+    "sample_size": 60,
+    "pre_registered_gate_cat_a_strict_min_pct": 10.0,
+    "verdict": "PASS",
+    "counts": {
+      "cat_a_strict": 30,
+      "cat_a_strict_pct": 50.0,
+      "cat_a_strict_wilson_95ci": [
+        37.74,
+        62.26
+      ],
+      "cat_a_vat_only_of_60": 25,
+      "cat_a_vat_only_of_60_pct": 41.67,
+      "cat_a_vat_only_of_60_wilson_95ci": [
+        30.06,
+        54.27
+      ],
+      "cat_a_vat_only_of_vat_54": 25,
+      "vat_domain_total_in_sample": 54,
+      "cat_a_vat_only_of_vat_54_pct": 46.3,
+      "cat_a_vat_only_of_vat_54_wilson_95ci": [
+        33.69,
+        59.39
+      ],
+      "cat_c_mixed": 4,
+      "cat_c_mixed_pct": 6.67,
+      "cat_c_mixed_wilson_95ci": [
+        2.62,
+        15.93
+      ],
+      "cat_a_plus_c": 34,
+      "cat_a_plus_c_pct": 56.67,
+      "cat_a_plus_c_wilson_95ci": [
+        44.1,
+        68.43
+      ],
+      "cat_b_procedural_compliance": 26,
+      "cat_b_procedural_compliance_pct": 43.33,
+      "cat_b_procedural_compliance_wilson_95ci": [
+        31.57,
+        55.9
+      ]
+    },
+    "cat_a_clusters": [
+      {
+        "cluster": "credit_note_discount_art40_54",
+        "count": 5,
+        "decision_ids": [
+          "gstc-tvac-v-152406-2022",
+          "gstc-tvac-v-175007-2023",
+          "gstc-tvac-v-174997-2023",
+          "gstc-tvac-v-239685-2024",
+          "gstc-tvac-v-239682-2024"
+        ]
+      },
+      {
+        "cluster": "out_of_scope_deemed_supply",
+        "count": 4,
+        "decision_ids": [
+          "gstc-tvac-v-232623-2024",
+          "gstc-tvac-v-246194-2024",
+          "gstc-tvac-v-246190-2024",
+          "gstc-tvac-vt-2025-273235"
+        ]
+      },
+      {
+        "cluster": "input_vat_invoice_art49_53",
+        "count": 4,
+        "decision_ids": [
+          "gstc-tvac-v-143157-2022",
+          "gstc-tvdr-vtr-2021-241",
+          "gstc-tvac-vt-2025-268967",
+          "gstc-tvdr-vtr-2021-243"
+        ]
+      },
+      {
+        "cluster": "excise_sweetened_bev_cliff",
+        "count": 3,
+        "decision_ids": [
+          "gstc-tvac-va-2026-272911",
+          "gstc-tvac-va-2026-281631",
+          "gstc-tvac-va-2026-282159"
+        ]
+      },
+      {
+        "cluster": "transitional_art79_cliff",
+        "count": 3,
+        "decision_ids": [
+          "gstc-tvac-v-136254-2022",
+          "gstc-tvac-va-2021-74",
+          "gstc-tvac-vt-2026-274597"
+        ]
+      },
+      {
+        "cluster": "real_estate_vat_developer_refund",
+        "count": 3,
+        "decision_ids": [
+          "gstc-tvac-v-234130-2024",
+          "gstc-tvac-v-133667-2022",
+          "gstc-tvac-v-239149-2024"
+        ]
+      },
+      {
+        "cluster": "time_of_supply_art20_23",
+        "count": 3,
+        "decision_ids": [
+          "gstc-tvac-v-242143-2024-",
+          "gstc-tvac-v-242159-2024-",
+          "gstc-tvac-va-2021-147"
+        ]
+      },
+      {
+        "cluster": "eligible_person_refund_art71_72",
+        "count": 2,
+        "decision_ids": [
+          "gstc-tvac-v-246746-2024",
+          "gstc-tvac-v-246744-2024"
+        ]
+      },
+      {
+        "cluster": "rett_valuation_and_m84",
+        "count": 2,
+        "decision_ids": [
+          "gstc-tvac-va-2026-277920",
+          "gstc-tvac-va-2026-280772"
+        ]
+      },
+      {
+        "cluster": "retroactive_registration_passthrough",
+        "count": 1,
+        "decision_ids": [
+          "gstc-tvac-v-234242-2024"
+        ]
+      }
+    ],
+    "cat_b_clusters": [
+      {
+        "cluster": "proc_time_bar",
+        "count": 8,
+        "decision_ids": [
+          "gstc-tvac-v-128318-2022",
+          "gstc-tvdr-vtr-2021-256",
+          "gstc-tvdr-vd-2021-809",
+          "gstc-tvdr-vtr-2021-262",
+          "gstc-tvdr-vd-2021-806",
+          "gstc-tvac-v-115749-2022",
+          "gstc-tvac-va-2021-149",
+          "gstc-tvdr-vd-2021-709"
+        ]
+      },
+      {
+        "cluster": "proc_strike_off_time_bar",
+        "count": 4,
+        "decision_ids": [
+          "gstc-tvac-vt-2025-264069",
+          "gstc-tvdr-vr-2021-539",
+          "gstc-tvac-va-2021-337",
+          "gstc-tvac-v-161714-2022"
+        ]
+      },
+      {
+        "cluster": "proc_50k_finality",
+        "count": 4,
+        "decision_ids": [
+          "gstc-tvac-v-96328-2022",
+          "gstc-tvac-v-169857-2023",
+          "gstc-tvac-v-234390-2024",
+          "gstc-tvac-v-91102-2022"
+        ]
+      },
+      {
+        "cluster": "factual_audit_sufficiency",
+        "count": 2,
+        "decision_ids": [
+          "gstc-tvac-v-161717-2022",
+          "gstc-tvac-v-135754-2022"
+        ]
+      },
+      {
+        "cluster": "proc_portal_remand",
+        "count": 2,
+        "decision_ids": [
+          "gstc-tvac-v-161609-2022",
+          "gstc-tvac-v-144010-2022"
+        ]
+      },
+      {
+        "cluster": "proc_bank_guarantee_remand",
+        "count": 2,
+        "decision_ids": [
+          "gstc-tvac-v-155844-2022",
+          "gstc-tvac-v-155830-2022"
+        ]
+      },
+      {
+        "cluster": "compliance_penalty_amnesty",
+        "count": 2,
+        "decision_ids": [
+          "gstc-tvdr-vd-2021-636",
+          "gstc-tvac-v-177277-2023"
+        ]
+      },
+      {
+        "cluster": "proc_jurisdiction_res_judicata",
+        "count": 2,
+        "decision_ids": [
+          "gstc-tvac-v-196864-2023",
+          "gstc-tvac-vt-2025-270331"
+        ]
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "decision_id": "gstc-tvac-v-161717-2022",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "audit_trial_balance_completeness",
+      "short_en_note": "Pure factual/evidentiary audit dispute over whether Q4 2020 purchase invoices and full-year trial balance sufficiently substantiated SAR 27,982.25 purchases; TVAC summarily affirmed TVDR without adjudicating any statutory boundary."
+    },
+    {
+      "decision_id": "gstc-tvac-va-2026-272911",
+      "category": "Cat A",
+      "domain": "Excise",
+      "pattern_tag": "excise_post_clearance_reassessment",
+      "short_en_note": "Substantive excise taxability & post-clearance boundary: Customs released imported sweetened beverages without charging 50% excise, leading TVDR to cancel ZATCA's reassessment; TVAC reversed under Excise IR Art. 2 & 17(4)-(5) and GCC Customs Art. 176(2), holding customs clearance without reservation does not bar post-clearance 50% excise reassessment based on product sugar label."
+    },
+    {
+      "decision_id": "gstc-tvac-vt-2025-264069",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "procedural_dismissal_after_strike_off",
+      "short_en_note": "Pure procedural dismissal: prior case was struck off and deemed non-existent; taxpayer's mistaken belief that Dec 2019 and Dec 2020 objections were merged did not excuse refiling past deadline."
+    },
+    {
+      "decision_id": "gstc-tvac-v-161216-2022",
+      "category": "Cat C",
+      "domain": "VAT",
+      "pattern_tag": "art23_time_of_supply_summary_affirmance",
+      "short_en_note": "Mixed/summary decision: ZATCA contested TVDR's substantive exclusion of SAR 2.36M from Dec 2018 sales under GCC VAT Agreement Art. 23(1) (plus amnesty penalty recalculation), but TVAC summarily affirmed TVDR without articulating the underlying factual mechanics; conservatively placed in Cat C."
+    },
+    {
+      "decision_id": "gstc-tvac-v-136254-2022",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "art79_3_written_certificate_zero_rating",
+      "short_en_note": "Substantive transitional zero-rating evidentiary cliff (Art. 79(3) VAT IR): pre-30 May 2017 contracts lose 0% transitional relief at TVDR if written customer deductibility certificates lack TINs/registration proof; TVAC reversed after verifying customer certificates and VAT registration certificates."
+    },
+    {
+      "decision_id": "gstc-tvac-v-96328-2022",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "appeal_inadmissible_under_50k",
+      "short_en_note": "Pure procedural dismissal: TVAC dismissed appeal as inadmissible because dispute value did not exceed SAR 50,000 finality threshold under Art. 33(1) GSTC Rules."
+    },
+    {
+      "decision_id": "gstc-tvac-v-232623-2024",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "deemed_supply_vip_perks_and_real_estate_art49",
+      "short_en_note": "Multi-issue substantive VAT boundary adjudicated for June 2020 bank return: ZATCA & GSTC upheld (i) real estate input VAT disallowance under Art. 49 VAT IR, (ii) taxation of free VIP customer perks as a deemed supply, and (iii) standard-rating of claimed offshore transactions."
+    },
+    {
+      "decision_id": "gstc-tvac-v-161609-2022",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "portal_technical_error_remand",
+      "short_en_note": "Pure procedural remand: taxpayer proved GSTC portal technical outage via dated screenshot + same-day email filing; TVAC reversed time-bar dismissal and remanded for merits."
+    },
+    {
+      "decision_id": "gstc-tvac-va-2021-74",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "art79_3_gcc_2015_summit_anticipation_cliff",
+      "short_en_note": "Textbook Statute-vs-Practice cliff: although Art. 79(3)(a) VAT IR states contracts signed before 30 May 2017 qualify for transitional 0% VAT, TVAC reversed TVDR and ruled contracts signed after the 9-10 Dec 2015 GCC 36th Summit already anticipated VAT (and excluding VAT only on ad pass-through costs fails holistic Art. 1 supply definition), imposing standard VAT + 50% error & 5%/mo late-payment penalties."
+    },
+    {
+      "decision_id": "gstc-tvac-v-152406-2022",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "sales_returns_disallowed_without_credit_note",
+      "short_en_note": "Substantive Art. 40 & Art. 54 credit-note cliff: taxpayer reported SAR 15M sales and SAR 15M returns (net 0 VAT); TVAC reversed TVDR and disallowed the entire SAR 15M return reduction because Art. 40 & Art. 54 VAT IR strictly require issuing compliant credit notes and supporting documentation."
+    },
+    {
+      "decision_id": "gstc-tvac-v-128318-2022",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "late_objection_dismissal",
+      "short_en_note": "Pure procedural dismissal for missing statutory objection deadline; TVAC affirmed TVDR."
+    },
+    {
+      "decision_id": "gstc-tvac-v-175007-2023",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "pre_invoice_cancellations_and_insurer_rejections_art40",
+      "short_en_note": "Substantive Art. 40 & Art. 54 healthcare VAT boundary (July 2020): ZATCA assessed VAT on hospital pre-invoice cancelled admissions and medical insurer claim rejections/settlements for lacking Art. 54 credit notes; TVDR & TVAC cancelled ZATCA's assessment."
+    },
+    {
+      "decision_id": "gstc-tvac-v-174997-2023",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "pre_invoice_cancellations_and_insurer_rejections_art40",
+      "short_en_note": "Companion substantive Art. 40 & Art. 54 healthcare VAT boundary (March 2020): TVDR & TVAC cancelled ZATCA's assessment on cancelled pre-invoice hospital admissions and insurer claim rejections."
+    },
+    {
+      "decision_id": "gstc-tvac-v-135754-2022",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "audit_sample_missing_docs_later_produced",
+      "short_en_note": "Pure factual/evidentiary audit-sampling dispute: taxpayer failed to hand over sampled purchase docs during ZATCA audit, later produced them to TVDR which restored SAR 720.6k; no statutory formula boundary disputed."
+    },
+    {
+      "decision_id": "gstc-tvdr-vtr-2021-256",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "late_claim_dismissal_art49",
+      "short_en_note": "Pure procedural time-bar dismissal under Art. 49 VAT Law (filed >7 months after notice, past 30-day limit)."
+    },
+    {
+      "decision_id": "gstc-tvdr-vd-2021-809",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "late_claim_dismissal_late_reg_penalty",
+      "short_en_note": "Pure procedural time-bar dismissal of appeal against SAR 10,000 late-registration penalty (filed 59 days after notice vs 30-day deadline)."
+    },
+    {
+      "decision_id": "gstc-tvac-v-239176-2024",
+      "category": "Cat C",
+      "domain": "VAT",
+      "pattern_tag": "input_vat_invoice_ledger_conflict_summary",
+      "short_en_note": "Mixed/summary input-VAT compliance case: ZATCA disallowed SAR 620.7k Q1 2019 input VAT citing invoice/ledger discrepancies and statutory non-compliance; TVDR restored it and TVAC summarily affirmed without specifying which Art. 53 element was at issue; conservatively placed in Cat C."
+    },
+    {
+      "decision_id": "gstc-tvac-v-155844-2022",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "unlawful_bank_guarantee_barrier_remand",
+      "short_en_note": "Pure procedural remand: ZATCA blocked objection by demanding a bank guarantee; TVAC held no statutory basis exists for requiring a bank guarantee to lodge an objection and remanded for merits."
+    },
+    {
+      "decision_id": "gstc-tvac-v-234130-2024",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "developer_refund_mr1754_book_entry_and_period_cliff",
+      "short_en_note": "Substantive sub-regulatory developer refund cliff (Art. 70(14) VAT IR + Ministerial Resolution 1754 §§3,5): licensed real-estate developer incurred VAT building a municipally required kindergarten/road to market its project (and ZATCA had even allowed it in Q1 2021), yet Q3 2021 refund was denied because MR 1754 strictly requires VAT to relate to real estate booked in the licensed project's own accounts under the edition active in that period."
+    },
+    {
+      "decision_id": "gstc-tvac-v-163219-2022",
+      "category": "Cat C",
+      "domain": "VAT",
+      "pattern_tag": "mixed_assessment_form_defect_and_asset_margin_vs_gross",
+      "short_en_note": "Mixed procedural + substantive case: TVDR cancelled ZATCA's SAR 2.85M assessment citing formal administrative defect AND substantive dispute over taxing fixed-asset disposals on gross sale price vs profit margin; TVAC summarily affirmed TVDR without separating the two grounds."
+    },
+    {
+      "decision_id": "gstc-tvac-v-239685-2024",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "early_payment_cash_discount_forces_input_vat_cut",
+      "short_en_note": "Textbook Statute-vs-Practice cliff (Dec 2020, SAR 539,108.87 VAT): TVDR agreed early-payment cash discounts were financial and did not require cutting input VAT when suppliers reported 100% gross output VAT; TVAC REVERSED under GCC Art. 47 & VAT IR Art. 40(1)(c),(3),(6), holding buyer MUST reduce input VAT even when supplier never adjusts output VAT (accepting asymmetric double-tax friction)."
+    },
+    {
+      "decision_id": "gstc-tvac-v-133667-2022",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "first_home_a86_seller_declare_and_moj_deed_time_of_supply",
+      "short_en_note": "Multi-issue substantive real-estate VAT boundary (Q3 2020, 15%): TVAC ruled (i) time of supply is MOJ title-deed transfer date under GCC Art. 23(1)-(2) absent proof of earlier possession; (ii) Royal Order A/86 First-Home State VAT-bearing does NOT exempt the seller from declaring full 15% VAT to ZATCA (seller must declare and claim reimbursement from Ministry of Housing); (iii) personal bank deposits cannot be taxed wholesale without proving commercial nexus."
+    },
+    {
+      "decision_id": "gstc-tvdr-vtr-2021-262",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "late_claim_dismissal_field_penalty",
+      "short_en_note": "Pure procedural time-bar dismissal of appeal against Q3 2020 field-inspection penalty."
+    },
+    {
+      "decision_id": "gstc-tvac-v-155830-2022",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "unlawful_bank_guarantee_barrier_remand",
+      "short_en_note": "Pure procedural remand (companion to #18): unlawful bank-guarantee precondition for lodging objection."
+    },
+    {
+      "decision_id": "gstc-tvac-v-246746-2024",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "eligible_person_refund_registration_date_cliff",
+      "short_en_note": "Substantive Art. 71(1) & Art. 72(1) VAT IR refund cliff (SAR 1.84M): company obtained Eligible Person registration on 2024-06-03 and filed FY 2023 refund before 2024-06-30 via email (portal icon missing), arguing Art. 72(1) eligibility precedes registration; TVDR & TVAC denied the entire SAR 1.84M refund."
+    },
+    {
+      "decision_id": "gstc-tvac-v-242143-2024-",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "unbilled_ifrs_revenue_not_continuous_supply_art20",
+      "short_en_note": "Textbook Statute-vs-Practice boundary (Aug 2022, SAR 414,651.50 tax+penalties): ZATCA & TVDR treated IFRS accrued unbilled revenue as an Art. 20 continuous supply; TVAC REVERSED under GCC Art. 23 & VAT IR Art. 20, distinguishing milestone supply/installation/testing contracts from periodic continuous supplies and holding accounting accruals do not trigger VAT."
+    },
+    {
+      "decision_id": "gstc-tvac-v-169857-2023",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "appeal_inadmissible_under_50k",
+      "short_en_note": "Pure procedural dismissal: dispute amount ≤ SAR 50,000 finality threshold under Art. 33(1) GSTC Rules."
+    },
+    {
+      "decision_id": "gstc-tvac-va-2026-277920",
+      "category": "Cat A",
+      "domain": "RETT",
+      "pattern_tag": "rett_fair_market_value_not_exchange_average_and_temporal_law",
+      "short_en_note": "Substantive RETT valuation & temporal-law boundary: TVAC held (i) 2021 transfer is governed by 2020 Ministerial Resolution 712 RETT IR, not 2024 Royal Decree M/84; (ii) Art. 6(2) 'below fair market value' does NOT permit ZATCA to reassess based on MOJ Real Estate Exchange district average prices without property-specific appraisal."
+    },
+    {
+      "decision_id": "gstc-tvdr-vr-2021-539",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "strike_off_non_attendance",
+      "short_en_note": "Pure procedural strike-off under Art. 20 GSTC Rules for non-attendance and failure to reactivate within 30 days."
+    },
+    {
+      "decision_id": "gstc-tvac-v-246744-2024",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "eligible_person_refund_registration_date_cliff",
+      "short_en_note": "Companion Art. 71(1) & Art. 72(1) VAT IR eligible-person refund cliff (SAR 14.49M denied for FY 2023 despite June 2024 registration approval and pre-June-30 email filing)."
+    },
+    {
+      "decision_id": "gstc-tvac-v-239682-2024",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "early_payment_cash_discount_forces_input_vat_cut",
+      "short_en_note": "Companion early-payment cash discount cliff (Dec 2021, SAR 796,789.67 VAT): TVAC reversed TVDR and mandated downward buyer input-VAT adjustment under GCC Art. 47 & VAT IR Art. 40(1)(c),(3),(6) regardless of supplier non-adjustment."
+    },
+    {
+      "decision_id": "gstc-tvac-va-2021-337",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "appeal_inadmissible_after_settlement",
+      "short_en_note": "Pure procedural dismissal: TVAC held appeal inadmissible because parties had settled before TVDR (Art. 42(3) GSTC Rules)."
+    },
+    {
+      "decision_id": "gstc-tvac-v-143157-2022",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "input_vat_tin_mismatch_cured_by_branch_conversion",
+      "short_en_note": "Substantive input VAT invoice-TIN/name boundary (Sept 2020, 15% on SAR 3.42M): ZATCA & TVDR disallowed input VAT because invoices carried an old establishment name/TIN; TVAC REVERSED on SAR 3.42M where MoC records proved sole-proprietorship-to-branch conversion and cancellation of the old TIN (while upholding disallowance of SAR 156.7k other inputs)."
+    },
+    {
+      "decision_id": "gstc-tvac-va-2026-272677",
+      "category": "Cat C",
+      "domain": "Excise",
+      "pattern_tag": "excise_customs_disclosure_reversed_on_email_admission",
+      "short_en_note": "Mixed substantive + procedural/estoppel decision: TVDR adjudicated substantive customs-officer HS-code entry defense for sweetened beverages, but TVAC reversed solely on binding written email admission agreeing to ZATCA's preliminary reassessment."
+    },
+    {
+      "decision_id": "gstc-tvdr-vd-2021-636",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "penalty_amnesty_waiver_eligibility",
+      "short_en_note": "Pure penalty/amnesty compliance dispute (Q1 2020 late-payment penalty): no dispute on underlying VAT computation; TVDR cancelled penalty under First Amnesty Initiative."
+    },
+    {
+      "decision_id": "gstc-tvac-v-246194-2024",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "cancellation_fees_out_of_scope_and_pre2018_tickets",
+      "short_en_note": "Substantive VAT scope & transitional timing decision (Feb 2018 airline): TVAC (i) upheld VAT on 2017 pre-VAT ticket sales for 2018-2019 flights (SAR 17.47M), and (ii) REVERSED ZATCA & TVDR on SAR 12.14M ticket cancellation fees (<24h), ruling genuine liquidated damages are Out of VAT Scope under GCC Art. 1, VAT Law Art. 2 & VAT IR Art. 14."
+    },
+    {
+      "decision_id": "gstc-tvac-va-2026-281631",
+      "category": "Cat A",
+      "domain": "Excise",
+      "pattern_tag": "excise_trace_glucose_vs_sfda_gso_zero_threshold",
+      "short_en_note": "Textbook Statute-vs-Technical-Standard cliff (Aug 2023 coffee import): SFDA/GSO 2233 §11/4/4 treats <0.5g/100g trace glucose (used as carrier, not sweetener) as 'zero sugar', leading TVDR to cancel 50% excise; TVAC REVERSED and imposed 50% excise because pre-2026 Excise IR Art. 2(1) taxed ANY added sugar regardless of quantity until tiered g/100ml rules (Board Res. 06-06-25) took effect on 2026-01-01."
+    },
+    {
+      "decision_id": "gstc-tvac-v-234242-2024",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "retroactive_vat_reg_effective_date_lease_passthrough",
+      "short_en_note": "Substantive retroactive registration effective-date cliff: TVDR limited heirs' VAT recovery from commercial land tenant to periods after certificate issuance (2022-08-28); TVAC REVERSED under GCC Art. 30, ruling retroactive effective date (2018-01-01) makes lessor taxable retroactively and entitles lessor to recover full SAR 52,500 VAT from tenant."
+    },
+    {
+      "decision_id": "gstc-tvac-v-242159-2024-",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "unbilled_ifrs_revenue_not_continuous_supply_art20",
+      "short_en_note": "Companion Art. 20 continuous-supply vs IFRS unbilled-revenue decision (Oct 2022, SAR 352,958.71): TVAC reversed ZATCA & TVDR, holding accounting revenue-matching accruals are not Art. 20 continuous supplies."
+    },
+    {
+      "decision_id": "gstc-tvdr-vtr-2021-241",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "input_vat_disallowed_english_only_and_exact_cr_name_art53",
+      "short_en_note": "Textbook Art. 53(5) & Art. 49(7) input VAT formal trap (Oct 2019, aviation services): TVDR disallowed 100% of input VAT despite commercial outlay because tickets/invoices were in English only and did not match exact Commercial Register legal name — and refused simultaneous agent re-characterization of output VAT absent separate Art. 63(2)/(4)/(5) correction."
+    },
+    {
+      "decision_id": "gstc-tvdr-vd-2021-806",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "late_claim_dismissal_31_days",
+      "short_en_note": "Pure procedural time-bar dismissal (filed 31 days after objection rejection notice vs 30-day statutory deadline under Art. 2 GSTC Rules)."
+    },
+    {
+      "decision_id": "gstc-tvac-v-177277-2023",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "financial_distress_guarantee_and_missed_requests",
+      "short_en_note": "Pure procedural/compliance dispute (Nov 2018 assessment): taxpayer cited financial distress, bank-guarantee waiver request, and registered phone being abroad; no substantive tax-formula boundary disputed."
+    },
+    {
+      "decision_id": "gstc-tvac-va-2021-147",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "time_of_supply_constructive_possession_without_invoice",
+      "short_en_note": "Substantive Art. 20 / Art. 23 time-of-supply boundary: lessor argued VAT is only due upon invoice issuance or payment; ZATCA, TVDR & TVAC held constructive possession of leased equipment + financial-statement accrued revenue triggered taxable supply even with zero invoices issued."
+    },
+    {
+      "decision_id": "gstc-tvac-v-196864-2023",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "res_judicata_procedural_remand",
+      "short_en_note": "Pure procedural remand: TVDR dismissed SAR 20,000 real-estate VAT suit for res judicata without citing prior judgment operative text; TVAC reversed under Art. 86 Law of Evidence and remanded."
+    },
+    {
+      "decision_id": "gstc-tvac-vt-2025-270331",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "lack_of_subject_matter_jurisdiction",
+      "short_en_note": "Pure procedural dismissal for lack of subject-matter jurisdiction over customs-duty refund claim; TVAC affirmed."
+    },
+    {
+      "decision_id": "gstc-tvac-vt-2025-268967",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "insurer_input_vat_out_of_network_repair_customer_test",
+      "short_en_note": "Textbook Statute-vs-ZATCA-Guide boundary (July 2022, SAR 110,309.03 VAT): ZATCA & TVDR disallowed motor insurer's input VAT on out-of-network vehicle repairs citing lack of direct workshop contract & ZATCA Guide; TVAC REVERSED under GCC Art. 1 & 48, holding the invoice-named insurer IS the taxable customer in its core insurance activity and ZATCA Guides cannot retroactively restrict statutory deduction rights."
+    },
+    {
+      "decision_id": "gstc-tvac-v-144010-2022",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "portal_technical_error_remand",
+      "short_en_note": "Pure procedural remand: taxpayer proved portal technical outage + timely email filing; TVAC reversed dismissal and remanded for merits."
+    },
+    {
+      "decision_id": "gstc-tvac-v-246190-2024",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "manpower_commission_only_clearing_accounts_and_cancellation_out_of_scope",
+      "short_en_note": "Multi-issue substantive VAT scope decision (June 2019): TVAC upheld (i) taxing only commission (not pass-through salaries) on qualifying manpower secondment, (ii) cancelling ZATCA's one-sided taxation of debit entries in accounting clearing/suspense accounts, (iii) taxing 2017 tickets for 2018-2019 flights, and (iv) ruling SAR 14.08M ticket cancellation fees Out of VAT Scope."
+    },
+    {
+      "decision_id": "gstc-tvac-va-2026-282159",
+      "category": "Cat A",
+      "domain": "Excise",
+      "pattern_tag": "excise_trace_glucose_vs_sfda_gso_zero_threshold",
+      "short_en_note": "Companion excise trace-sugar cliff (Aug 2022 cappuccino import): TVAC reversed TVDR's reliance on SFDA/GSO 2233 <0.5g zero-sugar rule and imposed 50% sweetened-beverage excise because pre-2026 Excise IR Art. 2(1) & 3(4) taxed any added glucose/palm sugar until 2026-01-01."
+    },
+    {
+      "decision_id": "gstc-tvac-v-234390-2024",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "appeal_inadmissible_under_50k",
+      "short_en_note": "Pure procedural dismissal: cross-appeals inadmissible because dispute value ≤ SAR 50,000 finality threshold under Art. 33(1) GSTC Rules."
+    },
+    {
+      "decision_id": "gstc-tvac-vt-2025-273235",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "principal_vs_agent_fatoora_handwritten_and_unpublished_penalty_schedule",
+      "short_en_note": "Triple substantive VAT boundary (Q1 2022, SAR 1.06M output VAT + SAR 5k input VAT + evasion penalty): GSTC (i) taxed full gross luxury-goods sales (SAR 7.07M) rather than brokerage commission for failing agent criteria; (ii) upheld disallowance of handwritten purchase invoices post-FATOORA Phase 1; (iii) ruled ZATCA Governor Decision 33077 & Board Res. 7-3-2017 penalty schedule unenforceable due to unproven official publication, capping Art. 40 evasion penalty at 1x statutory minimum."
+    },
+    {
+      "decision_id": "gstc-tvac-v-161714-2022",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "appeal_inadmissible_after_strike_off",
+      "short_en_note": "Pure procedural dismissal: TVDR struck off case and 30-day reactivation period lapsed (Art. 20 GSTC Rules)."
+    },
+    {
+      "decision_id": "gstc-tvac-v-239149-2024",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "offplan_delivery_delay_crossing_vat_cliff_incidence_shift",
+      "short_en_note": "Substantive transitional VAT incidence cliff: off-plan residential unit delivery was contractually due pre-VAT, but developer's unexcused delay pushed handover past 2018-01-01 triggering SAR 55,226.08 VAT; TVAC reversed TVDR and shifted statutory consumer VAT burden back onto developer via contractual liability."
+    },
+    {
+      "decision_id": "gstc-tvac-v-115749-2022",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "late_objection_dismissal",
+      "short_en_note": "Pure procedural dismissal for late objection; TVAC affirmed TVDR."
+    },
+    {
+      "decision_id": "gstc-tvdr-vtr-2021-243",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "input_vat_disallowed_english_only_and_exact_cr_name_art53",
+      "short_en_note": "Companion Art. 53(5) & Art. 49(7) input VAT formal trap (Dec 2019, aviation services): 100% input VAT disallowed on English-only / non-exact CR-name tickets/invoices, with no simultaneous agent output-VAT offset absent Art. 63 correction."
+    },
+    {
+      "decision_id": "gstc-tvac-va-2026-280772",
+      "category": "Cat A",
+      "domain": "RETT",
+      "pattern_tag": "rett_chained_deed_taxation_and_m84_penalty_nonretroactivity",
+      "short_en_note": "Substantive RETT formal-deed vs economic-substance cliff + temporal penalty non-retroactivity: TVAC (i) upheld separate RETT on each of 11 back-to-back 0-4 day intermediary transfers (SAR 4.85M vs SAR 1.96M paid), rejecting single-transaction substance defense, and (ii) cancelled additional penalty because Royal Decree M/84 (effective 2025-04-10) cannot apply retroactively to 2022-11-20 sale."
+    },
+    {
+      "decision_id": "gstc-tvac-vt-2026-274597",
+      "category": "Cat A",
+      "domain": "VAT",
+      "pattern_tag": "usufruct_art5_pre_vat_assignment_and_amnesty_non_admission",
+      "short_en_note": "Substantive GCC Art. 5 usufruct timing + legal effect of amnesty payment (Sept 2021, SAR 545,493.28 VAT): TVAC (i) upheld 15% VAT on 2021 usufruct revenue despite 2006-2007 initial assignment, and (ii) reversed TVDR's 'dispute ended' ruling on penalties, holding payment under an amnesty initiative does not extinguish the right to dispute liability."
+    },
+    {
+      "decision_id": "gstc-tvac-va-2021-149",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "late_objection_dismissal",
+      "short_en_note": "Pure procedural time-bar dismissal; TVAC affirmed TVDR."
+    },
+    {
+      "decision_id": "gstc-tvdr-vd-2021-709",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "late_claim_dismissal_late_reg_penalty",
+      "short_en_note": "Pure procedural time-bar dismissal of appeal against late-registration penalty (filed 81 days after notice vs 30-day deadline)."
+    },
+    {
+      "decision_id": "gstc-tvac-v-91102-2022",
+      "category": "Cat B",
+      "domain": "VAT",
+      "pattern_tag": "appeal_inadmissible_under_50k",
+      "short_en_note": "Pure procedural dismissal: dispute value ≤ SAR 50,000 finality threshold under Art. 42(1) GSTC Rules."
+    }
+  ]
+}

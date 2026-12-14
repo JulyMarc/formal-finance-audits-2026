@@ -1,0 +1,6 @@
+name = "TaxToolsFormal"
+version = "0.1.0"
+defaultTargets = ["TaxToolsFormal"]
+
+[[lean_lib]]
+name = "TaxToolsFormal"

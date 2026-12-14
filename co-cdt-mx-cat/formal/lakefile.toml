@@ -1,0 +1,10 @@
+name = "oplomo_formal"
+version = "0.1.0"
+defaultTargets = ["OplomoFormal"]
+
+[[lean_lib]]
+name = "OplomoFormal"
+
+[[lean_exe]]
+name = "oplomo_verify"
+root = "Main"

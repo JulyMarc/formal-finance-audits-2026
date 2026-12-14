@@ -1,0 +1,251 @@
+calculator_id,calculator_name,entity_type,external,principal_cop,rate_ea_pct,days,lean_gross_365,lean_ret_365,lean_net_365,calc_gross,calc_ret,calc_net,diff_gross_cop,diff_ret_cop,diff_net_cop,root_causes
+banco_finandina,Banco Finandina,Banco (SFC),True,10000000,10,30,78645,3146,75499,79742,3190,76552,1097,44,1053,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,10000000,10,90,237795,9512,228283,241138,9646,231492,3343,134,3209,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,10000000,10,180,481244,19250,461994,488090,19524,468566,6846,274,6572,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,10000000,10,360,985648,39426,946222,1000000,40000,960000,14352,574,13778,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,10000000,10,365,1000000,40000,960000,1014568,40583,973985,14568,583,13985,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,10000000,10,540,1514325,60573,1453752,1536900,61476,1475424,22575,903,21672,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,10000000,11.5,30,89871,3595,86276,91125,3645,87480,1254,50,1204,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,10000000,11.5,90,272043,10882,261161,275873,11035,264838,3830,153,3677,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,10000000,11.5,180,551486,22059,529427,559355,22374,536981,7869,315,7554,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,10000000,11.5,360,1133386,45335,1088051,1150000,46000,1104000,16614,665,15949,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,10000000,11.5,365,1150000,46000,1104000,1166875,46675,1120200,16875,675,16200,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,10000000,11.5,540,1747377,69895,1677482,1773675,70947,1702728,26298,1052,25246,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,50000000,10,30,393224,15729,377495,398708,15948,382760,5484,219,5265,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,50000000,10,90,1188973,47559,1141414,1205688,48228,1157460,16715,669,16046,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,50000000,10,180,2406220,96249,2309971,2440450,97618,2342832,34230,1369,32861,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,50000000,10,360,4928238,197130,4731108,5000000,200000,4800000,71762,2870,68892,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,50000000,10,365,5000000,200000,4800000,5072841,202914,4869927,72841,2914,69927,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,50000000,10,540,7571626,302865,7268761,7684500,307380,7377120,112874,4515,108359,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,50000000,11.5,30,449354,17974,431380,455625,18225,437400,6271,251,6020,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,50000000,11.5,90,1360214,54409,1305805,1379363,55175,1324188,19149,766,18383,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,50000000,11.5,180,2757431,110297,2647134,2796775,111871,2684904,39344,1574,37770,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,50000000,11.5,360,5666930,226677,5440253,5750000,230000,5520000,83070,3323,79747,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,50000000,11.5,365,5750000,230000,5520000,5834373,233375,5600998,84373,3375,80998,360_vs_365;nominal_6dec_rounding
+banco_finandina,Banco Finandina,Banco (SFC),True,50000000,11.5,540,8736884,349475,8387409,8868375,354735,8513640,131491,5260,126231,360_vs_365;nominal_6dec_rounding
+banco_union,Banco Unión,Banco (SFC),True,10000000,10,30,78645,3146,75499,79742,3190,76552,1097,44,1053,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,10000000,10,90,237795,9512,228283,241138,9646,231492,3343,134,3209,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,10000000,10,180,481244,19250,461994,488090,19524,468566,6846,274,6572,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,10000000,10,360,985648,39426,946222,1000003,40000,960003,14355,574,13781,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,10000000,10,365,1000000,40000,960000,1014574,40583,973991,14574,583,13991,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,10000000,10,540,1514325,60573,1453752,1536902,61476,1475426,22577,903,21674,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,10000000,11.5,30,89871,3595,86276,91125,3645,87480,1254,50,1204,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,10000000,11.5,90,272043,10882,261161,275873,11035,264838,3830,153,3677,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,10000000,11.5,180,551486,22059,529427,559357,22374,536983,7871,315,7556,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,10000000,11.5,360,1133386,45335,1088051,1150003,46000,1104003,16617,665,15952,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,10000000,11.5,365,1150000,46000,1104000,1166873,46675,1120198,16873,675,16198,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,10000000,11.5,540,1747377,69895,1677482,1773686,70947,1702739,26309,1052,25257,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,50000000,10,30,393224,15729,377495,398708,15948,382760,5484,219,5265,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,50000000,10,90,1188973,47559,1141414,1205688,48228,1157460,16715,669,16046,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,50000000,10,180,2406220,96249,2309971,2440449,97618,2342831,34229,1369,32860,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,50000000,10,360,4928238,197130,4731108,5000014,200001,4800013,71776,2871,68905,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,50000000,10,365,5000000,200000,4800000,5072869,202915,4869954,72869,2915,69954,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,50000000,10,540,7571626,302865,7268761,7684508,307380,7377128,112882,4515,108367,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,50000000,11.5,30,449354,17974,431380,455624,18225,437399,6270,251,6019,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,50000000,11.5,90,1360214,54409,1305805,1379367,55175,1324192,19153,766,18387,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,50000000,11.5,180,2757431,110297,2647134,2796787,111871,2684915,39356,1574,37781,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,50000000,11.5,360,5666930,226677,5440253,5750014,230001,5520013,83084,3324,79760,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,50000000,11.5,365,5750000,230000,5520000,5834364,233375,5600990,84364,3375,80990,360_vs_365;hidden_rate_offset
+banco_union,Banco Unión,Banco (SFC),True,50000000,11.5,540,8736884,349475,8387409,8868432,354737,8513695,131548,5262,126286,360_vs_365;hidden_rate_offset
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,10000000,10,30,78645,3146,75499,78650,3146,75504,5,0,5,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,10000000,10,90,237795,9512,228283,237800,9512,228288,5,0,5,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,10000000,10,180,481244,19250,461994,481250,19250,462000,6,0,6,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,10000000,10,360,985648,39426,946222,985650,39426,946224,2,0,2,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,10000000,10,365,1000000,40000,960000,1000010,40000,960010,10,0,10,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,10000000,10,540,1514325,60573,1453752,1514330,60573,1453757,5,0,5,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,10000000,11.5,30,89871,3595,86276,89880,3595,86285,9,0,9,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,10000000,11.5,90,272043,10882,261161,272050,10882,261168,7,0,7,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,10000000,11.5,180,551486,22059,529427,551490,22060,529430,4,1,3,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,10000000,11.5,360,1133386,45335,1088051,1133390,45336,1088054,4,1,3,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,10000000,11.5,365,1150000,46000,1104000,1150000,46000,1104000,0,0,0,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,10000000,11.5,540,1747377,69895,1677482,1747380,69895,1677485,3,0,3,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,50000000,10,30,393224,15729,377495,393250,15730,377520,26,1,25,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,50000000,10,90,1188973,47559,1141414,1189000,47560,1141440,27,1,26,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,50000000,10,180,2406220,96249,2309971,2406250,96250,2310000,30,1,29,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,50000000,10,360,4928238,197130,4731108,4928250,197130,4731120,12,0,12,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,50000000,10,365,5000000,200000,4800000,5000050,200002,4800048,50,2,48,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,50000000,10,540,7571626,302865,7268761,7571650,302866,7268784,24,1,23,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,50000000,11.5,30,449354,17974,431380,449400,17976,431424,46,2,44,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,50000000,11.5,90,1360214,54409,1305805,1360250,54410,1305840,36,1,35,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,50000000,11.5,180,2757431,110297,2647134,2757450,110298,2647152,19,1,18,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,50000000,11.5,360,5666930,226677,5440253,5666950,226678,5440272,20,1,19,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,50000000,11.5,365,5750000,230000,5520000,5750000,230000,5520000,0,0,0,rounding_ceil_6dec;dead_down_branch
+nu_colombia_cdt,Nu Colombia (CDT Nu),Banco (SFC),True,50000000,11.5,540,8736884,349475,8387409,8736900,349476,8387424,16,1,15,rounding_ceil_6dec;dead_down_branch
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,10000000,10,30,78645,3146,75499,79742,3190,76552,1097,44,1053,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,10000000,10,90,237795,9512,228283,241138,9646,231492,3343,134,3209,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,10000000,10,180,481244,19250,461994,488090,19524,468566,6846,274,6572,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,10000000,10,360,985648,39426,946222,1000000,40000,960000,14352,574,13778,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,10000000,10,365,1000000,40000,960000,1014568,40583,973985,14568,583,13985,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,10000000,10,540,1514325,60573,1453752,1536900,61476,1475424,22575,903,21672,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,10000000,11.5,30,89871,3595,86276,91125,3645,87480,1254,50,1204,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,10000000,11.5,90,272043,10882,261161,275873,11035,264838,3830,153,3677,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,10000000,11.5,180,551486,22059,529427,559355,22374,536981,7869,315,7554,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,10000000,11.5,360,1133386,45335,1088051,1150000,46000,1104000,16614,665,15949,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,10000000,11.5,365,1150000,46000,1104000,1166875,46675,1120200,16875,675,16200,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,10000000,11.5,540,1747377,69895,1677482,1773675,70947,1702728,26298,1052,25246,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,50000000,10,30,393224,15729,377495,398708,15948,382760,5484,219,5265,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,50000000,10,90,1188973,47559,1141414,1205688,48228,1157460,16715,669,16046,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,50000000,10,180,2406220,96249,2309971,2440450,97618,2342832,34230,1369,32861,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,50000000,10,360,4928238,197130,4731108,5000000,200000,4800000,71762,2870,68892,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,50000000,10,365,5000000,200000,4800000,5072841,202914,4869927,72841,2914,69927,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,50000000,10,540,7571626,302865,7268761,7684500,307380,7377120,112874,4515,108359,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,50000000,11.5,30,449354,17974,431380,455625,18225,437400,6271,251,6020,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,50000000,11.5,90,1360214,54409,1305805,1379363,55175,1324188,19149,766,18383,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,50000000,11.5,180,2757431,110297,2647134,2796775,111871,2684904,39344,1574,37770,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,50000000,11.5,360,5666930,226677,5440253,5750000,230000,5520000,83070,3323,79747,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,50000000,11.5,365,5750000,230000,5520000,5834373,233375,5600998,84373,3375,80998,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+coopetrol_cdat,Coopetrol (CDAT),Cooperativa (SES),True,50000000,11.5,540,8736884,349475,8387409,8868375,354735,8513640,131491,5260,126231,360_vs_365;missing_retefuente_below_threshold;nominal_6dec_rounding
+valiu_co,Valiü Colombia,Comparador CO,True,10000000,10,30,78645,3146,75499,79741,3190,76551,1096,44,1052,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,10000000,10,90,237795,9512,228283,241137,9645,231492,3342,133,3209,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,10000000,10,180,481244,19250,461994,488088,19524,468564,6844,274,6570,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,10000000,10,360,985648,39426,946222,1000000,40000,960000,14352,574,13778,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,10000000,10,365,1000000,40000,960000,1014571,40583,973988,14571,583,13988,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,10000000,10,540,1514325,60573,1453752,1536897,61476,1475421,22572,903,21669,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,10000000,11.5,30,89871,3595,86276,91125,3645,87480,1254,50,1204,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,10000000,11.5,90,272043,10882,261161,275873,11035,264838,3830,153,3677,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,10000000,11.5,180,551486,22059,529427,559356,22374,536982,7870,315,7555,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,10000000,11.5,360,1133386,45335,1088051,1150000,46000,1104000,16614,665,15949,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,10000000,11.5,365,1150000,46000,1104000,1166870,46675,1120195,16870,675,16195,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,10000000,11.5,540,1747377,69895,1677482,1773682,70947,1702735,26305,1052,25253,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,50000000,10,30,393224,15729,377495,398707,15948,382759,5483,219,5264,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,50000000,10,90,1188973,47559,1141414,1205684,48227,1157457,16711,668,16043,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,50000000,10,180,2406220,96249,2309971,2440442,97618,2342824,34222,1369,32853,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,50000000,10,360,4928238,197130,4731108,5000000,200000,4800000,71762,2870,68892,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,50000000,10,365,5000000,200000,4800000,5072855,202914,4869941,72855,2914,69941,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,50000000,10,540,7571626,302865,7268761,7684487,307379,7377108,112861,4514,108347,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,50000000,11.5,30,449354,17974,431380,455623,18225,437398,6269,251,6018,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,50000000,11.5,90,1360214,54409,1305805,1379364,55175,1324189,19150,766,18384,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,50000000,11.5,180,2757431,110297,2647134,2796780,111871,2684909,39349,1574,37775,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,50000000,11.5,360,5666930,226677,5440253,5750000,230000,5520000,83070,3323,79747,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,50000000,11.5,365,5750000,230000,5520000,5834350,233374,5600976,84350,3374,80976,360_vs_365
+valiu_co,Valiü Colombia,Comparador CO,True,50000000,11.5,540,8736884,349475,8387409,8868410,354736,8513674,131526,5261,126265,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,10000000,10,30,78645,3146,75499,79741,3190,76552,1096,44,1053,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,10000000,10,90,237795,9512,228283,241137,9645,231491,3342,133,3208,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,10000000,10,180,481244,19250,461994,488088,19524,468565,6844,274,6571,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,10000000,10,360,985648,39426,946222,1000000,40000,960000,14352,574,13778,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,10000000,10,365,1000000,40000,960000,1014571,40583,973988,14571,583,13988,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,10000000,10,540,1514325,60573,1453752,1536897,61476,1475421,22572,903,21669,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,10000000,11.5,30,89871,3595,86276,91125,3645,87480,1254,50,1204,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,10000000,11.5,90,272043,10882,261161,275873,11035,264838,3830,153,3677,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,10000000,11.5,180,551486,22059,529427,559356,22374,536982,7870,315,7555,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,10000000,11.5,360,1133386,45335,1088051,1150000,46000,1104000,16614,665,15949,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,10000000,11.5,365,1150000,46000,1104000,1166870,46675,1120195,16870,675,16195,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,10000000,11.5,540,1747377,69895,1677482,1773682,70947,1702735,26305,1052,25253,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,50000000,10,30,393224,15729,377495,398707,15948,382759,5483,219,5264,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,50000000,10,90,1188973,47559,1141414,1205684,48227,1157457,16711,668,16043,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,50000000,10,180,2406220,96249,2309971,2440442,97618,2342825,34222,1369,32854,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,50000000,10,360,4928238,197130,4731108,5000000,200000,4800000,71762,2870,68892,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,50000000,10,365,5000000,200000,4800000,5072855,202914,4869940,72855,2914,69940,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,50000000,10,540,7571626,302865,7268761,7684487,307379,7377107,112861,4514,108346,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,50000000,11.5,30,449354,17974,431380,455623,18225,437398,6269,251,6018,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,50000000,11.5,90,1360214,54409,1305805,1379364,55175,1324189,19150,766,18384,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,50000000,11.5,180,2757431,110297,2647134,2796780,111871,2684909,39349,1574,37775,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,50000000,11.5,360,5666930,226677,5440253,5750000,230000,5520000,83070,3323,79747,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,50000000,11.5,365,5750000,230000,5520000,5834350,233374,5600976,84350,3374,80976,360_vs_365
+comparamigo_co,Comparamigo Colombia,Comparador CO/LatAm,True,50000000,11.5,540,8736884,349475,8387409,8868410,354736,8513674,131526,5261,126265,360_vs_365
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,10000000,10,30,78645,3146,75499,79740,0,79740,1095,-3146,4241,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,10000000,10,90,237795,9512,228283,241140,0,241140,3345,-9512,12857,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,10000000,10,180,481244,19250,461994,488090,0,488090,6846,-19250,26096,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,10000000,10,360,985648,39426,946222,1000000,0,1000000,14352,-39426,53778,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,10000000,10,365,1000000,40000,960000,1014570,0,1014570,14570,-40000,54570,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,10000000,10,540,1514325,60573,1453752,1536900,0,1536900,22575,-60573,83148,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,10000000,11.5,30,89871,3595,86276,91120,0,91120,1249,-3595,4844,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,10000000,11.5,90,272043,10882,261161,275870,0,275870,3827,-10882,14709,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,10000000,11.5,180,551486,22059,529427,559360,0,559360,7874,-22059,29933,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,10000000,11.5,360,1133386,45335,1088051,1150000,0,1150000,16614,-45335,61949,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,10000000,11.5,365,1150000,46000,1104000,1166870,0,1166870,16870,-46000,62870,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,10000000,11.5,540,1747377,69895,1677482,1773680,0,1773680,26303,-69895,96198,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,50000000,10,30,393224,15729,377495,398700,0,398700,5476,-15729,21205,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,50000000,10,90,1188973,47559,1141414,1205700,0,1205700,16727,-47559,64286,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,50000000,10,180,2406220,96249,2309971,2440450,0,2440450,34230,-96249,130479,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,50000000,10,360,4928238,197130,4731108,5000000,0,5000000,71762,-197130,268892,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,50000000,10,365,5000000,200000,4800000,5072850,0,5072850,72850,-200000,272850,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,50000000,10,540,7571626,302865,7268761,7684500,0,7684500,112874,-302865,415739,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,50000000,11.5,30,449354,17974,431380,455600,0,455600,6246,-17974,24220,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,50000000,11.5,90,1360214,54409,1305805,1379350,0,1379350,19136,-54409,73545,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,50000000,11.5,180,2757431,110297,2647134,2796800,0,2796800,39369,-110297,149666,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,50000000,11.5,360,5666930,226677,5440253,5750000,0,5750000,83070,-226677,309747,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,50000000,11.5,365,5750000,230000,5520000,5834350,0,5834350,84350,-230000,314350,360_vs_365;missing_retefuente;factor_6dec_rounding
+decidetubanco_headline,DecideTuBanco,Comparador CO,True,50000000,11.5,540,8736884,349475,8387409,8868400,0,8868400,131516,-349475,480991,360_vs_365;missing_retefuente;factor_6dec_rounding
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,10000000,10,30,78645,3146,75499,78645,3146,75499,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,10000000,10,90,237795,9512,228283,237795,9512,228283,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,10000000,10,180,481244,19250,461994,481244,19250,461994,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,10000000,10,360,985648,39426,946222,985648,39426,946222,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,10000000,10,365,1000000,40000,960000,1000000,40000,960000,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,10000000,10,540,1514325,60573,1453752,1514325,60573,1453752,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,10000000,11.5,30,89871,3595,86276,89871,3595,86276,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,10000000,11.5,90,272043,10882,261161,272043,10882,261161,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,10000000,11.5,180,551486,22059,529427,551486,22059,529427,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,10000000,11.5,360,1133386,45335,1088051,1133386,45335,1088051,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,10000000,11.5,365,1150000,46000,1104000,1150000,46000,1104000,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,10000000,11.5,540,1747377,69895,1677482,1747377,69895,1677482,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,50000000,10,30,393224,15729,377495,393224,15729,377495,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,50000000,10,90,1188973,47559,1141414,1188973,47559,1141414,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,50000000,10,180,2406220,96249,2309971,2406220,96249,2309971,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,50000000,10,360,4928238,197130,4731108,4928238,197130,4731108,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,50000000,10,365,5000000,200000,4800000,5000000,200000,4800000,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,50000000,10,540,7571626,302865,7268761,7571626,302865,7268761,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,50000000,11.5,30,449354,17974,431380,449354,17974,431380,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,50000000,11.5,90,1360214,54409,1305805,1360214,54409,1305805,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,50000000,11.5,180,2757431,110297,2647134,2757431,110297,2647134,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,50000000,11.5,360,5666930,226677,5440253,5666930,226677,5440253,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,50000000,11.5,365,5750000,230000,5520000,5750000,230000,5520000,0,0,0,exact_match
+gerencie_co,Gerencie.com,Portal Tributario/Financiero CO,True,50000000,11.5,540,8736884,349475,8387409,8736884,349475,8387409,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,10000000,10,30,78645,3146,75499,78645,3146,75499,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,10000000,10,90,237795,9512,228283,237795,9512,228283,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,10000000,10,180,481244,19250,461994,481244,19250,461994,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,10000000,10,360,985648,39426,946222,985648,39426,946222,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,10000000,10,365,1000000,40000,960000,1000000,40000,960000,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,10000000,10,540,1514325,60573,1453752,1514325,60573,1453752,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,10000000,11.5,30,89871,3595,86276,89871,3595,86276,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,10000000,11.5,90,272043,10882,261161,272043,10882,261161,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,10000000,11.5,180,551486,22059,529427,551486,22059,529427,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,10000000,11.5,360,1133386,45335,1088051,1133386,45335,1088051,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,10000000,11.5,365,1150000,46000,1104000,1150000,46000,1104000,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,10000000,11.5,540,1747377,69895,1677482,1747377,69895,1677482,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,50000000,10,30,393224,15729,377495,393224,15729,377495,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,50000000,10,90,1188973,47559,1141414,1188973,47559,1141414,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,50000000,10,180,2406220,96249,2309971,2406220,96249,2309971,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,50000000,10,360,4928238,197130,4731108,4928238,197130,4731108,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,50000000,10,365,5000000,200000,4800000,5000000,200000,4800000,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,50000000,10,540,7571626,302865,7268761,7571626,302865,7268761,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,50000000,11.5,30,449354,17974,431380,449354,17974,431380,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,50000000,11.5,90,1360214,54409,1305805,1360214,54409,1305805,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,50000000,11.5,180,2757431,110297,2647134,2757431,110297,2647134,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,50000000,11.5,360,5666930,226677,5440253,5666930,226677,5440253,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,50000000,11.5,365,5750000,230000,5520000,5750000,230000,5520000,0,0,0,exact_match
+ahorrar_co,Ahorrar.com.co,Comparador CO,True,50000000,11.5,540,8736884,349475,8387409,8736884,349475,8387409,0,0,0,exact_match
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,10000000,10,30,78645,3146,75499,79741,3190,76551,1096,44,1052,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,10000000,10,90,237795,9512,228283,241137,9645,231492,3342,133,3209,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,10000000,10,180,481244,19250,461994,488088,19524,468564,6844,274,6570,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,10000000,10,360,985648,39426,946222,1000000,40000,960000,14352,574,13778,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,10000000,10,365,1000000,40000,960000,1014571,40583,973988,14571,583,13988,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,10000000,10,540,1514325,60573,1453752,1536897,61476,1475421,22572,903,21669,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,10000000,11.5,30,89871,3595,86276,91125,3645,87480,1254,50,1204,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,10000000,11.5,90,272043,10882,261161,275873,11035,264838,3830,153,3677,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,10000000,11.5,180,551486,22059,529427,559356,22374,536982,7870,315,7555,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,10000000,11.5,360,1133386,45335,1088051,1150000,46000,1104000,16614,665,15949,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,10000000,11.5,365,1150000,46000,1104000,1166870,46675,1120195,16870,675,16195,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,10000000,11.5,540,1747377,69895,1677482,1773682,70947,1702735,26305,1052,25253,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,50000000,10,30,393224,15729,377495,398707,15948,382759,5483,219,5264,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,50000000,10,90,1188973,47559,1141414,1205684,48227,1157457,16711,668,16043,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,50000000,10,180,2406220,96249,2309971,2440442,97618,2342824,34222,1369,32853,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,50000000,10,360,4928238,197130,4731108,5000000,200000,4800000,71762,2870,68892,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,50000000,10,365,5000000,200000,4800000,5072855,202914,4869941,72855,2914,69941,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,50000000,10,540,7571626,302865,7268761,7684487,307379,7377108,112861,4514,108347,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,50000000,11.5,30,449354,17974,431380,455623,18225,437398,6269,251,6018,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,50000000,11.5,90,1360214,54409,1305805,1379364,55175,1324189,19150,766,18384,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,50000000,11.5,180,2757431,110297,2647134,2796780,111871,2684909,39349,1574,37775,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,50000000,11.5,360,5666930,226677,5440253,5750000,230000,5520000,83070,3323,79747,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,50000000,11.5,365,5750000,230000,5520000,5834350,233374,5600976,84350,3374,80976,360_vs_365_disclosed
+oplomo_cdt_js,oPlomo.com (Internal Reference),Reference (Internal),False,50000000,11.5,540,8736884,349475,8387409,8868410,354736,8513674,131526,5261,126265,360_vs_365_disclosed
+credifamilia_cf,Credifamilia CF,Compañía de Financiamiento (SFC),True,10000000,12.0,180,574794,22992,551802,583000,23320,559680,8206,328,7878,360_vs_365;nominal_2dec_truncation
+credifamilia_cf,Credifamilia CF,Compañía de Financiamiento (SFC),True,10000000,12.3,270,896003,35840,860163,909000,36360,872640,12997,520,12477,360_vs_365;nominal_2dec_truncation
+credifamilia_cf,Credifamilia CF,Compañía de Financiamiento (SFC),True,10000000,13.0,360,1281097,51244,1229853,1300000,52000,1248000,18903,756,18147,360_vs_365;nominal_2dec_truncation
+credifamilia_cf,Credifamilia CF,Compañía de Financiamiento (SFC),True,10000000,12.55,540,1911411,76456,1834955,1941000,77640,1863360,29589,1184,28405,360_vs_365;nominal_2dec_truncation
+credifamilia_cf,Credifamilia CF,Compañía de Financiamiento (SFC),True,10000000,12.4,720,2593364,103735,2489629,2634000,105360,2528640,40636,1625,39011,360_vs_365;nominal_2dec_truncation
+credifamilia_cf,Credifamilia CF,Compañía de Financiamiento (SFC),True,50000000,12.0,180,2873968,114959,2759009,2915000,116600,2798400,41032,1641,39391,360_vs_365;nominal_2dec_truncation
+credifamilia_cf,Credifamilia CF,Compañía de Financiamiento (SFC),True,50000000,12.3,270,4480015,179201,4300814,4545000,181800,4363200,64985,2599,62386,360_vs_365;nominal_2dec_truncation
+credifamilia_cf,Credifamilia CF,Compañía de Financiamiento (SFC),True,50000000,13.0,360,6405486,256219,6149267,6500000,260000,6240000,94514,3781,90733,360_vs_365;nominal_2dec_truncation
+credifamilia_cf,Credifamilia CF,Compañía de Financiamiento (SFC),True,50000000,12.55,540,9557054,382282,9174772,9705000,388200,9316800,147946,5918,142028,360_vs_365;nominal_2dec_truncation
+credifamilia_cf,Credifamilia CF,Compañía de Financiamiento (SFC),True,50000000,12.4,720,12966821,518673,12448148,13170000,526800,12643200,203179,8127,195052,360_vs_365;nominal_2dec_truncation

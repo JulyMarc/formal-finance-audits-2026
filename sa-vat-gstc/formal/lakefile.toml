@@ -1,0 +1,6 @@
+name = "sa-tax-formal"
+version = "0.1.0"
+defaultTargets = ["SaTaxFormal"]
+
+[[lean_lib]]
+name = "SaTaxFormal"
